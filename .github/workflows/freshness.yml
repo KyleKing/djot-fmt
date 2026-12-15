@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
 
       # pkl evaluates .doneram.pkl and mise answers the tool resolvers.
-      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       - uses: kyleking/doneram@1ee1e46fdba806776d4d5eb5ecd187f7ccdf6f4b # v3.2.3
         with:
@@ -62,7 +62,7 @@ jobs:
           persist-credentials: false
 
       # pkl evaluates .doneram.pkl and mise answers the tool resolvers.
-      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       - uses: kyleking/doneram@1ee1e46fdba806776d4d5eb5ecd187f7ccdf6f4b # v3.2.3
         with:
