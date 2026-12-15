@@ -46,7 +46,7 @@ class GoSharedLibraryHook(BuildHookInterface):
 
     PLUGIN_NAME = 'go-shared-library'
 
-    def initialize(self, version: str, build_data: dict[str, Any]) -> None:  # ruff: ignore[unused-method-argument]
+    def initialize(self, version: str, build_data: dict[str, Any]) -> None:  # ruff: ignore[unused-method-parameter]
         """Build the library into the package directory before the wheel is assembled."""
         if self.target_name != 'wheel':
             return

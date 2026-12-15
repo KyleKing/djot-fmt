@@ -27,7 +27,7 @@ djot-fmt = "djot_fmt._cli:main"
 dev = [
   "hatchling>=1.27",  # the build hook is type-checked alongside the package
   "pytest>=8",
-  "ruff>=0.9",
+  "ruff>=0.17.7",
   "ty>=0.0.1a1",
 ]
 
@@ -65,13 +65,13 @@ quote-style = "single"
 ignore = [
   "missing-trailing-comma",  # conflicts with the formatter
   "missing-copyright-notice",  # this repo carries its license in LICENSE, not in file headers
-  "incorrect-blank-line-before-class",  # incompatible with D211
-  "multi-line-summary-second-line",  # incompatible with D212
-  "raw-string-in-exception",  # a literal message reads better than a name used once
+  "incorrect-blank-line-before-class-docstring",  # incompatible with D211
+  "multiline-docstring-summary-on-first-line",  # incompatible with D212
+  "string-literal-in-exception",  # a literal message reads better than a name used once
   "print",  # the CLI prints on purpose
-  "raise-vanilla-args",  # these exceptions carry their context in the message
-  "docstring-missing-returns",  # one-line docstrings say it already
-  "docstring-missing-exception",  # one-line docstrings say it already
+  "raise-exception-with-message",  # these exceptions carry their context in the message
+  "missing-docstring-returns-section",  # one-line docstrings say it already
+  "undocumented-raised-exception",  # one-line docstrings say it already
   "suspicious-subprocess-import",  # the build hook has to shell out to the Go toolchain
 ]
 preview = true
@@ -81,7 +81,7 @@ select = ["ALL"]
 inline-quotes = "single"
 
 [tool.ruff.lint.per-file-ignores]
-"bindings/python/tests/*" = ["D", "boolean-type-hint-positional-argument", "implicit-namespace-package", "magic-value-comparison", "assert"]
+"bindings/python/tests/*" = ["D", "boolean-annotated-positional-parameter", "implicit-namespace-package", "magic-value-comparison", "assert"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
