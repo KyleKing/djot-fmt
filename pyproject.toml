@@ -25,10 +25,10 @@ djot-fmt = "djot_fmt._cli:main"
 
 [dependency-groups]
 dev = [
-  "hatchling>=1.27",  # the build hook is type-checked alongside the package
-  "pytest>=8",
+  "hatchling>=1.33.0",  # the build hook is type-checked alongside the package
+  "pytest>=9.2.0",
   "ruff>=0.17.7",
-  "ty>=0.0.1a1",
+  "ty>=1.4.0",
 ]
 
 [build-system]
